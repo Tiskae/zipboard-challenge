@@ -1,5 +1,5 @@
 import clsx from "clsx";
-import * as styles from "./FAQItem.module.scss";
+import styles from "./FAQItem.module.scss";
 
 type FAQItemProps = {
   title: string;
